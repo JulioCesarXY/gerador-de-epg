@@ -3,275 +3,235 @@
   <channel id="YeeaahTV">
     <display-name>Yeeaah TV2</display-name>
   </channel>
-  <programme start="20261203015900 -0300" stop="20261203035900 -0300" channel="YeeaahTV">
-    <title lang="pt">Yeeaah Drops</title>
-    <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
-  </programme>
-  <programme start="20261203035900 -0300" stop="20261203040000 -0300" channel="YeeaahTV">
-    <title lang="pt">Yeeaah Drops</title>
-    <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
-  </programme>
-  <programme start="20261203040000 -0300" stop="20261203052900 -0300" channel="YeeaahTV">
+  <programme start="20261204100000 -0300" stop="20261204112900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Esportes</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203052900 -0300" stop="20261203053000 -0300" channel="YeeaahTV">
+  <programme start="20261204112900 -0300" stop="20261204113000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203053000 -0300" stop="20261203055900 -0300" channel="YeeaahTV">
+  <programme start="20261204113000 -0300" stop="20261204115900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Zone</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203055900 -0300" stop="20261203060000 -0300" channel="YeeaahTV">
+  <programme start="20261204115900 -0300" stop="20261204120000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203060000 -0300" stop="20261203075900 -0300" channel="YeeaahTV">
+  <programme start="20261204120000 -0300" stop="20261204135900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Games</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203075900 -0300" stop="20261203080000 -0300" channel="YeeaahTV">
+  <programme start="20261204135900 -0300" stop="20261204140000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203080000 -0300" stop="20261203092900 -0300" channel="YeeaahTV">
+  <programme start="20261204140000 -0300" stop="20261204152900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Esportes</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203092900 -0300" stop="20261203093000 -0300" channel="YeeaahTV">
+  <programme start="20261204152900 -0300" stop="20261204153000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203093000 -0300" stop="20261203112900 -0300" channel="YeeaahTV">
-    <title lang="pt">Yeeaah Games</title>
-    <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
-  </programme>
-  <programme start="20261203112900 -0300" stop="20261203113000 -0300" channel="YeeaahTV">
-    <title lang="pt">Yeeaah Drops</title>
-    <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
-  </programme>
-  <programme start="20261203113000 -0300" stop="20261203115900 -0300" channel="YeeaahTV">
+  <programme start="20261204153000 -0300" stop="20261204155900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Zone</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203115900 -0300" stop="20261203120000 -0300" channel="YeeaahTV">
+  <programme start="20261204155900 -0300" stop="20261204160000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203120000 -0300" stop="20261203135900 -0300" channel="YeeaahTV">
+  <programme start="20261204160000 -0300" stop="20261204175900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Games</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203135900 -0300" stop="20261203140000 -0300" channel="YeeaahTV">
+  <programme start="20261204175900 -0300" stop="20261204180000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203140000 -0300" stop="20261203152900 -0300" channel="YeeaahTV">
+  <programme start="20261204180000 -0300" stop="20261204192900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Esportes</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203152900 -0300" stop="20261203153000 -0300" channel="YeeaahTV">
+  <programme start="20261204192900 -0300" stop="20261204193000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203153000 -0300" stop="20261203155900 -0300" channel="YeeaahTV">
+  <programme start="20261204193000 -0300" stop="20261204195900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Zone</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203155900 -0300" stop="20261203160000 -0300" channel="YeeaahTV">
+  <programme start="20261204195900 -0300" stop="20261204200000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203160000 -0300" stop="20261203175900 -0300" channel="YeeaahTV">
+  <programme start="20261204200000 -0300" stop="20261204215900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Games</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203175900 -0300" stop="20261203180000 -0300" channel="YeeaahTV">
+  <programme start="20261204215900 -0300" stop="20261204220000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203180000 -0300" stop="20261203192900 -0300" channel="YeeaahTV">
+  <programme start="20261204220000 -0300" stop="20261204232900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Esportes</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203192900 -0300" stop="20261203193000 -0300" channel="YeeaahTV">
+  <programme start="20261204232900 -0300" stop="20261204233000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203193000 -0300" stop="20261203195900 -0300" channel="YeeaahTV">
+  <programme start="20261204233000 -0300" stop="20261204235900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Zone</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203195900 -0300" stop="20261203200000 -0300" channel="YeeaahTV">
+  <programme start="20261204235900 -0300" stop="20261204235900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203200000 -0300" stop="20261203215900 -0300" channel="YeeaahTV">
+  <programme start="20261204000000 -0300" stop="20261204015900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Games</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203215900 -0300" stop="20261203220000 -0300" channel="YeeaahTV">
+  <programme start="20261204015900 -0300" stop="20261204020000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203220000 -0300" stop="20261203232900 -0300" channel="YeeaahTV">
+  <programme start="20261204020000 -0300" stop="20261204022900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Esportes</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203232900 -0300" stop="20261203233000 -0300" channel="YeeaahTV">
+  <programme start="20261204022900 -0300" stop="20261204023000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203233000 -0300" stop="20261203235900 -0300" channel="YeeaahTV">
+  <programme start="20261204023000 -0300" stop="20261204025900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Zone</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203235900 -0300" stop="20261203235900 -0300" channel="YeeaahTV">
+  <programme start="20261204025900 -0300" stop="20261204030000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203000000 -0300" stop="20261203015900 -0300" channel="YeeaahTV">
+  <programme start="20261204030000 -0300" stop="20261204045900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Games</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203015900 -0300" stop="20261203020000 -0300" channel="YeeaahTV">
+  <programme start="20261204045900 -0300" stop="20261204050000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203020000 -0300" stop="20261203032900 -0300" channel="YeeaahTV">
+  <programme start="20261204050000 -0300" stop="20261204062900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Esportes</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203032900 -0300" stop="20261203033000 -0300" channel="YeeaahTV">
+  <programme start="20261204062900 -0300" stop="20261204063000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203033000 -0300" stop="20261203035900 -0300" channel="YeeaahTV">
+  <programme start="20261204063000 -0300" stop="20261204065900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Zone</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203035900 -0300" stop="20261203040000 -0300" channel="YeeaahTV">
+  <programme start="20261204065900 -0300" stop="20261204070000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203040000 -0300" stop="20261203055900 -0300" channel="YeeaahTV">
+  <programme start="20261204070000 -0300" stop="20261204085900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Games</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203055900 -0300" stop="20261203060000 -0300" channel="YeeaahTV">
+  <programme start="20261204085900 -0300" stop="20261204090000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203060000 -0300" stop="20261203072900 -0300" channel="YeeaahTV">
+  <programme start="20261204090000 -0300" stop="20261204102900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Esportes</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203072900 -0300" stop="20261203073000 -0300" channel="YeeaahTV">
+  <programme start="20261204102900 -0300" stop="20261204103000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203073000 -0300" stop="20261203075900 -0300" channel="YeeaahTV">
+  <programme start="20261204103000 -0300" stop="20261204115900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Zone</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203075900 -0300" stop="20261203080000 -0300" channel="YeeaahTV">
+  <programme start="20261204115900 -0300" stop="20261204120000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203080000 -0300" stop="20261203095900 -0300" channel="YeeaahTV">
+  <programme start="20261204120000 -0300" stop="20261204135900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Games</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203095900 -0300" stop="20261203100000 -0300" channel="YeeaahTV">
+  <programme start="20261204135900 -0300" stop="20261204140000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203100000 -0300" stop="20261203112900 -0300" channel="YeeaahTV">
+  <programme start="20261204140000 -0300" stop="20261204152900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Esportes</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203112900 -0300" stop="20261203113000 -0300" channel="YeeaahTV">
+  <programme start="20261204152900 -0300" stop="20261204153000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203113000 -0300" stop="20261203115900 -0300" channel="YeeaahTV">
+  <programme start="20261204153000 -0300" stop="20261204155900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Zone</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203115900 -0300" stop="20261203120000 -0300" channel="YeeaahTV">
+  <programme start="20261204155900 -0300" stop="20261204160000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203120000 -0300" stop="20261203135900 -0300" channel="YeeaahTV">
+  <programme start="20261204160000 -0300" stop="20261204175900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Games</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203135900 -0300" stop="20261203140000 -0300" channel="YeeaahTV">
+  <programme start="20261204175900 -0300" stop="20261204180000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203140000 -0300" stop="20261203152900 -0300" channel="YeeaahTV">
+  <programme start="20261204180000 -0300" stop="20261204192900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Esportes</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203152900 -0300" stop="20261203153000 -0300" channel="YeeaahTV">
+  <programme start="20261204192900 -0300" stop="20261204193000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203153000 -0300" stop="20261203155900 -0300" channel="YeeaahTV">
+  <programme start="20261204193000 -0300" stop="20261204195900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Zone</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203155900 -0300" stop="20261203160000 -0300" channel="YeeaahTV">
+  <programme start="20261204195900 -0300" stop="20261204200000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203160000 -0300" stop="20261203175900 -0300" channel="YeeaahTV">
+  <programme start="20261204200000 -0300" stop="20261204215900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Games</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203175900 -0300" stop="20261203180000 -0300" channel="YeeaahTV">
+  <programme start="20261204215900 -0300" stop="20261204220000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203180000 -0300" stop="20261203192900 -0300" channel="YeeaahTV">
-    <title lang="pt">Yeeaah Esportes</title>
-    <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
-  </programme>
-  <programme start="20261203192900 -0300" stop="20261203193000 -0300" channel="YeeaahTV">
-    <title lang="pt">Yeeaah Drops</title>
-    <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
-  </programme>
-  <programme start="20261203193000 -0300" stop="20261203195900 -0300" channel="YeeaahTV">
+  <programme start="20261204220000 -0300" stop="20261204222900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Zone</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203195900 -0300" stop="20261203200000 -0300" channel="YeeaahTV">
+  <programme start="20261204222900 -0300" stop="20261204223000 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203200000 -0300" stop="20261203215900 -0300" channel="YeeaahTV">
-    <title lang="pt">Yeeaah Games</title>
-    <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
-  </programme>
-  <programme start="20261203215900 -0300" stop="20261203220000 -0300" channel="YeeaahTV">
-    <title lang="pt">Yeeaah Drops</title>
-    <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
-  </programme>
-  <programme start="20261203220000 -0300" stop="20261203232900 -0300" channel="YeeaahTV">
+  <programme start="20261204223000 -0300" stop="20261204235900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Esportes</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
-  <programme start="20261203232900 -0300" stop="20261203233000 -0300" channel="YeeaahTV">
-    <title lang="pt">Yeeaah Drops</title>
-    <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
-  </programme>
-  <programme start="20261203233000 -0300" stop="20261203235900 -0300" channel="YeeaahTV">
-    <title lang="pt">Yeeaah Zone</title>
-    <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
-  </programme>
-  <programme start="20261203235900 -0300" stop="20261203235900 -0300" channel="YeeaahTV">
+  <programme start="20261204235900 -0300" stop="20261204235900 -0300" channel="YeeaahTV">
     <title lang="pt">Yeeaah Drops</title>
     <desc lang="pt">Programação regular transmitida pela Yeeaah TV.</desc>
   </programme>
