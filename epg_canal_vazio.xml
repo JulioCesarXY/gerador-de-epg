@@ -3,100 +3,100 @@
   <channel id="Canal24.7">
     <display-name>Canal 24/7</display-name>
   </channel>
-  <programme start="20261223000000 -0300" stop="20261223010000 -0300" channel="Canal24.7">
-    <title lang="pt">Programação 24/7 (00:00 - 01:00)</title>
-    <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
-  </programme>
-  <programme start="20261223010000 -0300" stop="20261223020000 -0300" channel="Canal24.7">
+  <programme start="20261224010000 -0300" stop="20261224020000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (01:00 - 02:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223020000 -0300" stop="20261223030000 -0300" channel="Canal24.7">
+  <programme start="20261224020000 -0300" stop="20261224030000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (02:00 - 03:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223030000 -0300" stop="20261223040000 -0300" channel="Canal24.7">
+  <programme start="20261224030000 -0300" stop="20261224040000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (03:00 - 04:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223040000 -0300" stop="20261223050000 -0300" channel="Canal24.7">
+  <programme start="20261224040000 -0300" stop="20261224050000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (04:00 - 05:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223050000 -0300" stop="20261223060000 -0300" channel="Canal24.7">
+  <programme start="20261224050000 -0300" stop="20261224060000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (05:00 - 06:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223060000 -0300" stop="20261223070000 -0300" channel="Canal24.7">
+  <programme start="20261224060000 -0300" stop="20261224070000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (06:00 - 07:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223070000 -0300" stop="20261223080000 -0300" channel="Canal24.7">
+  <programme start="20261224070000 -0300" stop="20261224080000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (07:00 - 08:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223080000 -0300" stop="20261223090000 -0300" channel="Canal24.7">
+  <programme start="20261224080000 -0300" stop="20261224090000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (08:00 - 09:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223090000 -0300" stop="20261223100000 -0300" channel="Canal24.7">
+  <programme start="20261224090000 -0300" stop="20261224100000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (09:00 - 10:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223100000 -0300" stop="20261223110000 -0300" channel="Canal24.7">
+  <programme start="20261224100000 -0300" stop="20261224110000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (10:00 - 11:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223110000 -0300" stop="20261223120000 -0300" channel="Canal24.7">
+  <programme start="20261224110000 -0300" stop="20261224120000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (11:00 - 12:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223120000 -0300" stop="20261223130000 -0300" channel="Canal24.7">
+  <programme start="20261224120000 -0300" stop="20261224130000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (12:00 - 13:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223130000 -0300" stop="20261223140000 -0300" channel="Canal24.7">
+  <programme start="20261224130000 -0300" stop="20261224140000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (13:00 - 14:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223140000 -0300" stop="20261223150000 -0300" channel="Canal24.7">
+  <programme start="20261224140000 -0300" stop="20261224150000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (14:00 - 15:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223150000 -0300" stop="20261223160000 -0300" channel="Canal24.7">
+  <programme start="20261224150000 -0300" stop="20261224160000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (15:00 - 16:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223160000 -0300" stop="20261223170000 -0300" channel="Canal24.7">
+  <programme start="20261224160000 -0300" stop="20261224170000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (16:00 - 17:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223170000 -0300" stop="20261223180000 -0300" channel="Canal24.7">
+  <programme start="20261224170000 -0300" stop="20261224180000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (17:00 - 18:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223180000 -0300" stop="20261223190000 -0300" channel="Canal24.7">
+  <programme start="20261224180000 -0300" stop="20261224190000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (18:00 - 19:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223190000 -0300" stop="20261223200000 -0300" channel="Canal24.7">
+  <programme start="20261224190000 -0300" stop="20261224200000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (19:00 - 20:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223200000 -0300" stop="20261223210000 -0300" channel="Canal24.7">
+  <programme start="20261224200000 -0300" stop="20261224210000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (20:00 - 21:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223210000 -0300" stop="20261223220000 -0300" channel="Canal24.7">
+  <programme start="20261224210000 -0300" stop="20261224220000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (21:00 - 22:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223220000 -0300" stop="20261223230000 -0300" channel="Canal24.7">
+  <programme start="20261224220000 -0300" stop="20261224230000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (22:00 - 23:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
-  <programme start="20261223230000 -0300" stop="20261224000000 -0300" channel="Canal24.7">
+  <programme start="20261224230000 -0300" stop="20261225000000 -0300" channel="Canal24.7">
     <title lang="pt">Programação 24/7 (23:00 - 00:00)</title>
+    <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
+  </programme>
+  <programme start="20261225000000 -0300" stop="20261225010000 -0300" channel="Canal24.7">
+    <title lang="pt">Programação 24/7 (00:00 - 01:00)</title>
     <desc lang="pt">Programação Regular do Canal Ao Vivo.</desc>
   </programme>
 </tv>
